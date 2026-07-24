@@ -1,0 +1,8 @@
+user_data = ["Sprite", 169, 65.5]
+if len(user_data) >= 4:
+	print("ข้อมูลครบ")
+else:
+	print("ความยาวอดีต", len(user_data))
+	user_data.append("Active")
+	print("ความยาวล่าสุด", len(user_data))
+	print("ข้อมูลทั้งหมดในลิสต์",user_data)
