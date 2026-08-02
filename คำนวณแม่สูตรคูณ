@@ -1,0 +1,8 @@
+i = 1
+number = int(input("แม่สูตรคูณ: "))
+
+
+for x in range(20) :
+	
+	print(f"แม่คูณ{number} × {i} =  {number * i}")
+	i += 1
